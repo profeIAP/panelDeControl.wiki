@@ -1,3 +1,8 @@
+# Descargar proyecto completo
+
+> git clone "dfg"
+**CUIDADO**:cambia la dirección http por la de tu proyecto
+
 # Actualización
 
 > cd informatica-2bach-c 
@@ -12,7 +17,7 @@
 
 >git add .
 
->git commit-m
+>git commit -m "Un comentario explicatorio de lo que hemos hecho"
 
 >git push origin master
 
