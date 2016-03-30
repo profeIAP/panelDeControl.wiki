@@ -1,7 +1,7 @@
 # Descargar proyecto completo
 
-> git clone "dfg"
-**CUIDADO**:cambia la dirección http por la de tu proyecto
+> git clone "https://github.com/profeIAP/proyecto2015-16.git"
+>**CUIDADO**:cambia la dirección http por la de tu proyecto
 
 # Actualización
 
