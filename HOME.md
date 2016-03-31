@@ -8,7 +8,7 @@
 
 ## Actualización
 
-> cd informatica-2bach-c 
+> cd proyecto2015-16
 
 > git fetch # Pregunta si hay cambios en el servidor
 
