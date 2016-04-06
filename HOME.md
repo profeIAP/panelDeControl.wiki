@@ -1,10 +1,36 @@
 # Trabajando con GIT
 
+## Configuración
+
+Si quieres evitar que aparezca *usuario* como autor de tus subidas de código al repositorio, configura tu nombre y dirección de correo electrónicos
+
+> git config --global user.name "John Doe"
+
+> git config --global user.email johndoe@example.com
+
 ## Descargar proyecto completo
 
 > git clone "https://github.com/profeIAP/proyecto2015-16.git"
 
 >**CUIDADO**:cambia la dirección http por la de tu proyecto
+
+## Utilizar versión anterior del proyecto
+
+Si quieres probar cómo funcionaba el proyecto en alguna de las versiones anteriores deberás lanzar un
+
+> git checkout HASH_VERSION
+
+Donde **HASH_VERSION** es el ID del commit (p.e. el 723420 de uno de los commits de nuestro repositorio) al que quieres "viajar" en el tiempo.
+
+### Obteniendo el HASH_VERSION 
+
+Los distintos **HASH_VERSION** puedes consultarlos directamente en [el apdo. commits de nuestro GitHub](https://github.com/profeIAP/proyecto2015-16/commits/master) o lanzando un `git log` desde la terminal
+
+### Deshaciendo el salto
+
+Para volver al "presente" (última versión existente del proyecto) deberás lanzar un
+
+> git checkout master
 
 ## Actualización
 
@@ -26,11 +52,6 @@
 
 >git push origin master
 
-## Configuración
-
-> git config --global user.name "John Doe"
-
-> git config --global user.email johndoe@example.com
 ## Añadir un repositorio remoto
 
 De utilidad (entre otros) cuando
