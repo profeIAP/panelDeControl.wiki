@@ -18,6 +18,8 @@
 
 ## Subida
 
+> cd proyecto2015-16
+
 >git add .
 
 >git commit -m "Un comentario explicatorio de lo que hemos hecho"
