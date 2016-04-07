@@ -34,15 +34,22 @@ Para volver al "presente" (última versión existente del proyecto) deberás lan
 
 ## Actualización
 
-> cd proyecto2015-16
+La forma más sencilla es lanzar
 
-> git pull # Se actualiza automaticamente sin necesidad de los otros apartados. Si haces esto no necesitas el resto de comandos.
+> git pull
+
+pues actualiza automáticamente los cambios sin necesidad de lanzar varios comandos. 
+No siempre funciona: requiere que tus compañeros no hayan modificado el mismo fichero que tú (conflicto que debe ser resuelto manualmente)
+
+Si no funciona el comando anterior deberás recurrir a:
 
 > git fetch # Pregunta si hay cambios en el servidor
 
 > git status # No necesario (es para ver qué ha cambiado)
 
-> git merge origin # Se trae los cambios... hasta que no lo hagas tienes tu código
+> git merge origin # Se trae los cambios (hasta que no lo hagas tienes tu código)
+
+Ahora debes editar los ficheros que te indique *GIT* que tiene algún conflicto (ábrelos con el editor y busca las anotaciones que ha metido GIT)
 
 ## Subida
 
