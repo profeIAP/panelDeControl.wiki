@@ -36,6 +36,8 @@ Para volver al "presente" (última versión existente del proyecto) deberás lan
 
 > cd proyecto2015-16
 
+> git pull # Se actualiza automaticamente sin necesidad de los otros apartados. Si haces esto no necesitas el resto de comandos.
+
 > git fetch # Pregunta si hay cambios en el servidor
 
 > git status # No necesario (es para ver qué ha cambiado)
