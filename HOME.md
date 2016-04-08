@@ -53,8 +53,6 @@ Ahora debes editar los ficheros que te indique *GIT* que tiene algún conflicto 
 
 ## Subida
 
-> cd proyecto2015-16
-
 >git add .
 
 >git commit -m "Un comentario explicatorio de lo que hemos hecho"
