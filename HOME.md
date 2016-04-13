@@ -4,9 +4,9 @@
 
 Si quieres evitar que aparezca *usuario* como autor de tus subidas de código al repositorio, configura tu nombre y dirección de correo electrónicos
 
-> git config --global user.name "John Doe"
+> git config user.name "profeIAP"
 
-> git config --global user.email johndoe@example.com
+> git config user.email correoProfeIAP@correo.es
 
 ## Descargar proyecto completo
 
@@ -58,6 +58,36 @@ Ahora debes editar los ficheros que te indique *GIT* que tiene algún conflicto 
 >git commit -m "Un comentario explicatorio de lo que hemos hecho"
 
 >git push origin master
+
+## Resolviendo "colisiones"
+
+Fusionar (*merge*) ficheros de texto no suele se complicado pero, cuando hablamos de ficheros binarios (como la **base de datos** o alguna imagen) da más problemas.
+
+Ante una colisión de este tipo debemos plantearnos **¿qué fichero debemos dejar?**
+
+Si decides que **el tuyo** es el "bueno", lanza un:
+
+> git checkout --ours -- path/to/file.txt
+
+Si el bueno es **el subido por otro compañero**, lanza un
+
+> git checkout --theirs -- path/to/file.txt
+
+Donde *path/to/file.txt* es la ruta al fichero en conflicto.
+
+**Ejemplo:** supongamos (será más habitual de lo que deseas) que
+
++ **insertas** alumnos y/o partes desde la aplicación web. Dicha información se almacena en la BD (y por tanto, cambia el binario)
++ Otro compañero crea una tabla nueva para guardar nuevos datos (tu base de datos no contendrá dicha tabla hasta que te actualices)
+
+¿Qué *"checkout"* debes lanzar?
+
+Parece claro que es más importante tener la nueva tabla a que se pierdan los datos que has introducido ¿no te parece?
+
+En dicho caso, lanzaremos un `git checkout --theirs -- model/dictados.db` porque:
+
++ Es más importante su fichero (--theirs)
++ El fichero que ha colisionado es model/dictados.db (donde *model* es la carpeta donde tenemos la base de datos y *dictados.db* es el fichero que la contiene)
 
 ## Añadir un repositorio remoto
 
