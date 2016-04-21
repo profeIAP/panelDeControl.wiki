@@ -117,3 +117,5 @@ Esta extensión nos ayuda a la hora de ahorrar tiempo en escribir la localizaci�
 > sudo apt-get install nautilus-open-terminal "Para instalar la nueva extension"
 
 > nautilus -q "Para que reinicie Nautilus y que empiece a funcionar la nueva extensión"
+
+En todos los apartados donde se indique que hay que cambiar de directorio (comando cd de Linux) debería usarse "Open Terminal Here"
