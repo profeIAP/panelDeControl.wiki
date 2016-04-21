@@ -109,3 +109,11 @@ Imagina que quieres saber qué diferencias hay entre lo que está en tu equipo y
 > git diff master origin/master
 
 Compara tu rama master (local) contra la rama master del repositorio de tu grupo de trabajo.
+
+## Instalar la extensión ”open terminal here” de Nautilus
+
+Esta extensión nos ayuda a la hora de ahorrar tiempo en escribir la localización donde queremos que trabaje nuestro terminal. 
+
+> sudo apt-get install nautilus-open-terminal "Para instalar la nueva extension"
+
+> nautilus -q "Para que reinicie Nautilus y que empiece a funcionar la nueva extensión"
