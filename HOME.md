@@ -12,7 +12,7 @@ Si quieres evitar que aparezca *usuario* como autor de tus subidas de código al
 
 > git clone "https://github.com/profeIAP/proyecto2015-16.git"
 
->**CUIDADO**:cambia la dirección http por la de tu proyecto
+**CUIDADO**: cambia la dirección http por la de tu proyecto
 
 ## Utilizar versión anterior del proyecto
 
