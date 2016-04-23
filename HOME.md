@@ -110,6 +110,16 @@ Imagina que quieres saber qué diferencias hay entre lo que está en tu equipo y
 
 Compara tu rama master (local) contra la rama master del repositorio de tu grupo de trabajo.
 
+## Ramas en remoto
+
+Para subir nuestro código a una rama del repositorio compartido usaremos un
+
+> git push origin NOMBRE_DE_TU_RAMA
+
+Para descargar el código de una rama del servidor lanzaremos un
+
+> git checkout -t origin/NOMBRE_DE_TU_RAMA
+
 ## Instalar la extensión ”open terminal here” de Nautilus
 
 Esta extensión nos ayuda a la hora de ahorrar tiempo en escribir la localización donde queremos que trabaje nuestro terminal. 
