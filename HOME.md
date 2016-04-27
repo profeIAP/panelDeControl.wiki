@@ -24,7 +24,7 @@ Donde **HASH_VERSION** es el ID del commit (p.e. el 723420 de uno de los commits
 
 ### Obteniendo el HASH_VERSION 
 
-Los distintos **HASH_VERSION** puedes consultarlos directamente en [el apdo. commits de nuestro GitHub](https://github.com/profeIAP/proyecto2015-16/commits/master) o lanzando un `git log` desde la terminal
+Los distintos **HASH_VERSION** puedes consultarlos directamente en [el apdo. commits de nuestro GitHub](https://github.com/profeIAP/proyecto2015-16/commits/master) (o lanzando un `git log` desde la terminal)
 
 ### Deshaciendo el salto
 
