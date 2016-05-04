@@ -14,7 +14,7 @@ Si quieres evitar que aparezca *usuario* como autor de tus subidas de código al
 
 ## Descargar proyecto completo
 
-> git clone "https://github.com/profeIAP/proyecto2015-16.git"
+> git clone "https://github.com/profeIAP/panelDeControl"
 
 **CUIDADO**: cambia la dirección http por la de tu proyecto
 
