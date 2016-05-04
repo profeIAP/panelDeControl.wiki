@@ -1,5 +1,9 @@
 # Trabajando con GIT
 
+## Recomendaciónes
+
+Instalar extensión "Open Terminal Here" explicado en este documento https://goo.gl/O0k6IU para  ahorrar tiempo en escribir la localización donde queremos que trabaje nuestro terminal.
+
 ## Configuración
 
 Si quieres evitar que aparezca *usuario* como autor de tus subidas de código al repositorio, configura tu nombre y dirección de correo electrónicos
@@ -119,16 +123,6 @@ Para subir nuestro código a una rama del repositorio compartido usaremos un
 Para descargar el código de una rama del servidor lanzaremos un
 
 > git checkout -t origin/NOMBRE_DE_TU_RAMA
-
-## Instalar la extensión ”open terminal here” de Nautilus
-
-Esta extensión nos ayuda a la hora de ahorrar tiempo en escribir la localización donde queremos que trabaje nuestro terminal. 
-
-> sudo apt-get install nautilus-open-terminal "Para instalar la nueva extension"
-
-> nautilus -q "Para que reinicie Nautilus y que empiece a funcionar la nueva extensión"
-
-En todos los apartados donde se indique que hay que cambiar de directorio (comando cd de Linux) debería usarse "Open Terminal Here"
 
 ## Bibliografía
 
