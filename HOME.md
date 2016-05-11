@@ -23,6 +23,7 @@ Puedes comprobar qué valor cree Git que tiene una clave específica
 **EJEMPLO**
 
 $ git config user.name
+
 profeIAp
 
 ## Obtención de ayuda
