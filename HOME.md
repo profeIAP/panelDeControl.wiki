@@ -39,34 +39,45 @@ Si alguna vez necesitas ayuda usando Git, hay tres formas de ver la página del 
 **EJEMPLO**
 
 $ git help config
-
-GIT-CONFIG(1)                     Git Manual                     GIT-CONFIG(1)
-
+     
 NAME
+
        git-config - Get and set repository or global options
 
 SYNOPSIS
+
        git config [<file-option>] [type] [-z|--null] name [value [value_regex]]
+
        git config [<file-option>] [type] --add name value
+
        git config [<file-option>] [type] --replace-all name value [value_regex]
+
        git config [<file-option>] [type] [-z|--null] --get name [value_regex]
+
        git config [<file-option>] [type] [-z|--null] --get-all name [value_regex]
+
        git config [<file-option>] [type] [-z|--null] [--name-only] --get-regexp name_regex [value_regex]
+
        git config [<file-option>] [type] [-z|--null] --get-urlmatch name URL
+
        git config [<file-option>] --unset name [value_regex]
+
        git config [<file-option>] --unset-all name [value_regex]
+
        git config [<file-option>] --rename-section old_name new_name
+
        git config [<file-option>] --remove-section name
+
        git config [<file-option>] [-z|--null] [--name-only] -l | --list
+
        git config [<file-option>] --get-color name [default]
+
        git config [<file-option>] --get-colorbool name [stdout-is-tty]
+
        git config [<file-option>] -e | --edit
 
 DESCRIPTION
-       You can query/set/replace/unset options with this command. The name is
-       actually the section and the key separated by a dot, and the value will
-       be escaped.
-
+      
        Multiple lines can be added to an option by using the --add option. If
        you want to update or unset an option which can occur on multiple
        lines, a POSIX regexp value_regex needs to be given. Only the existing
@@ -90,29 +101,6 @@ DESCRIPTION
        configuration file by default, and options --system, --global, --file
        <filename> can be used to tell the command to write to that location
        (you can say --local but that is the default).
-
-       This command will fail with non-zero status upon error. Some exit codes
-       are:
-
-        1. The config file is invalid (ret=3),
-
-        2. can not write to the config file (ret=4),
-
-        3. no section or name was provided (ret=2),
-
-        4. the section or key is invalid (ret=1),
-
-        5. you try to unset an option which does not exist (ret=5),
-
-        6. you try to unset/set an option for which multiple lines match
-           (ret=5), or
-
-        7. you try to use an invalid regexp (ret=6).
-
-       On success, the command returns the exit code 0.
-
-
-
 
 ## Descargar proyecto completo
 
