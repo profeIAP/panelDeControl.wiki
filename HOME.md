@@ -24,11 +24,11 @@ Puedes comprobar qué valor cree Git que tiene una clave específica
 
 Si alguna vez necesitas ayuda usando Git, hay tres formas de ver la página del manual para cualquier comando de Git
 
-> git help <comando>
+> git help {comando}
 
-> git <comando> --help
+> git {comando} --help
 
-> man git-<comando>
+> man git-{comando}
 
 ## Descargar proyecto completo
 
