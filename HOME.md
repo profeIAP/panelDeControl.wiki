@@ -45,11 +45,13 @@ GIT-ADD(1)                        Git Manual                        GIT-ADD(1)
 NAME
        git-add - Add file contents to the index
 
+
 SYNOPSIS
        git add [--verbose | -v] [--dry-run | -n] [--force | -f] [--interactive | -i] [--patch | -p]
                  [--edit | -e] [--[no-]all | --[no-]ignore-removal | [--update | -u]]
                  [--intent-to-add | -N] [--refresh] [--ignore-errors] [--ignore-missing]
                  [--] [<pathspec>...]
+
 
 DESCRIPTION
        This command updates the index using the current content found in the
@@ -59,7 +61,8 @@ DESCRIPTION
        the changes made to the working tree files applied, or remove paths
        that do not exist in the working tree anymore.
 
-       The "index" holds a snapshot of the content of the working tree, and it
+
+The "index" holds a snapshot of the content of the working tree, and it
 
 ## Descargar proyecto completo
 
