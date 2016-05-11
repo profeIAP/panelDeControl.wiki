@@ -18,7 +18,12 @@ Si quieres comprobar tu configuración, lanza el siguiente comando para listar t
 
 Puedes comprobar qué valor cree Git que tiene una clave específica
 
-> git config {clave}
+> git config {clave} 
+
+**EJEMPLO**
+
+$ git config user.name
+profeIAp
 
 ## Obtención de ayuda
 
