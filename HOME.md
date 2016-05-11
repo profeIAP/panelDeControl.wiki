@@ -104,9 +104,15 @@ DESCRIPTION
 
 ## Descargar proyecto completo
 
-> git clone "https://github.com/profeIAP/panelDeControl"
+> git clone https://github.com/profeIAP/panelDeControl
 
 **CUIDADO**: cambia la dirección http por la de tu proyecto
+
+### Clonar rama remota
+
+> git clone -b NOMBRE_RAMA https://github.com/profeIAP/panelDeControl
+
+Donde **NOMBRE_RAMA** es la rama del servidor que deseas descargarte.
 
 ## Utilizar versión anterior del proyecto
 
