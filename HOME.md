@@ -12,6 +12,24 @@ Si quieres evitar que aparezca *usuario* como autor de tus subidas de código al
 
 > git config user.email correoProfeIAP@correo.es
 
+Si quieres comprobar tu configuración, lanza el siguiente comando para listar todas las propiedades que Git ha configurado
+
+> git config --list
+
+Puedes comprobar qué valor cree Git que tiene una clave específica
+
+> git config {clave}
+
+## Obtención de ayuda
+
+Si alguna vez necesitas ayuda usando Git, hay tres formas de ver la página del manual para cualquier comando de Git
+
+> git help <comando>
+
+> git <comando> --help
+
+> man git-<comando>
+
 ## Descargar proyecto completo
 
 > git clone "https://github.com/profeIAP/panelDeControl"
