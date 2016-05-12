@@ -38,7 +38,11 @@ Si alguna vez necesitas ayuda usando Git, hay tres formas de ver la página del 
 
 **EJEMPLO**
 
-$ git commit --help
+$ git help commit
+
+$ git add --help
+
+$ man git-status
      
 ## Descargar proyecto completo
 
