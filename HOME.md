@@ -16,6 +16,16 @@ Si quieres comprobar tu configuración, lanza el siguiente comando para listar t
 
 > git config --list
 
+**EJEMPLO**
+
+$ git config --lisr
+
+user.name=profeIAP
+
+user.email=correoProfeIAP@correo.es
+
+color.status=auto
+
 Puedes comprobar qué valor cree Git que tiene una clave específica
 
 > git config {clave} 
