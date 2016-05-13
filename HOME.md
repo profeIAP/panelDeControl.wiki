@@ -18,7 +18,7 @@ Si quieres comprobar tu configuración, lanza el siguiente comando para listar t
 
 **EJEMPLO**
 
-$ git config --lisr
+$ git config --list
 
 user.name=profeIAP
 
@@ -26,7 +26,7 @@ user.email=correoProfeIAP@correo.es
 
 color.status=auto
 
-Puedes comprobar qué valor cree Git que tiene una clave específica
+Puedes comprobar qué valor tiene Git para una clave específica
 
 > git config {clave} 
 
