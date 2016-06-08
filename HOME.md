@@ -35,6 +35,7 @@ Puedes comprobar qué valor tiene Git para una clave específica
 $ git config user.name
 
 profeIAP
+corregir el nombre de usuario que ha realizado el commit siguiendo los pasos que nos ponen arriba.
 
 ## Obtención de ayuda
 
