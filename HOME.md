@@ -37,6 +37,7 @@ $ git config user.name
 profeIAP
 
 corregir el nombre de usuario que ha realizado el commit siguiendo los pasos que nos ponen arriba.
+git commit --amend --author="Author Name <email@address.com>"
 
 ## Obtención de ayuda
 
