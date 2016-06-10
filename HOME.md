@@ -40,6 +40,7 @@ profeIAP
 
 Lo corregimos siguiendo los pasos que tenemos en el apartado de arriba. Para ello lanzamos el siguiente comando.
 git commit --amend --author="Author Name <email@address.com>"
+
 Ejemplo: si la historia de nuestro commit es 1-2-3-4-5 con 5 como un jefe, y desea cambiar el autor de 3 y 4, entonces lo haria:
 
 1. Especificamos el git rebase -i 2
