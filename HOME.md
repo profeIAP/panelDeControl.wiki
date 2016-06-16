@@ -39,7 +39,7 @@ profeIAP
 ###¿Cómo corregir el usuario que ha realizado un commit?
 
 Lo corregimos siguiendo los pasos que tenemos en el apartado de arriba. Para ello lanzamos el siguiente comando.
-git commit --amend --author="carmen456 <carmen456@gmail.com>"
+git commit --amend --author="carmen456 < carmen456@gmail.com >"
 
 ## Obtención de ayuda
 
