@@ -36,30 +36,10 @@ $ git config user.name
 
 profeIAP
 
-######¿Cómo corregir el usuario que ha realizado un commit?
+3. ¿Cómo corregir el usuario que ha realizado un commit?3
 
 Lo corregimos siguiendo los pasos que tenemos en el apartado de arriba. Para ello lanzamos el siguiente comando.
 git commit --amend --author="carmen456 <carmen456@gmail.com>"
-
-Ejemplo: si la historia de nuestro commit es 1-2-3-4-5 con 5 como un jefe, y desea cambiar el autor de 3 y 4, entonces lo haria:
-
-1. Especificamos el git rebase -i 2
-
-2. Cambiamos las líneas tanto para 3 y 4 para editar
-
-3. Una vez que el git rebase comenzó, lo primero sería hacer una pausa en 3
-
-4. Se podría lanzar git commit --amend --author="carmen456 <carmen456@gmail.com>"
-
-5. Tras esto lanzamos git rebase --continue
-
-6. Haríamos pausa de nuevo en 4
-
-7. Ahora lanzaríamos otra vez un git commit --amend --author="carmen456 <carmen456@gmail.com>"
-
-8. Volvemos a repetir lanzando un git rebase --continue
-
-9. Con esto se finalizaría.
 
 ## Obtención de ayuda
 
