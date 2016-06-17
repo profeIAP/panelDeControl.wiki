@@ -42,7 +42,7 @@ Corregimos el nombre de usuario (y su correo electrónico) siguiendo los pasos q
 
 Una vez hecho, lanzamos el siguiente comando
 
-> git commit --amend --author="carmen456 <carmen456@gmail.com>"
+> git commit --amend --author="carmen456 \<carmen456@gmail.com\>"
 
 Donde:
 
