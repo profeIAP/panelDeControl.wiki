@@ -47,7 +47,7 @@ Una vez hecho, lanzamos el siguiente comando
 Donde:
 
 + **carmen456** es el usuario de github
-+ **carmen456@gmail.com** es la dirección de correo electrónico
++ **\<carmen456@gmail.com\>** es la dirección de correo electrónico
 
 **NOTA:** No olvides poner la dirección de correo electrónico entre los signos de mayor y menor.
 
