@@ -187,6 +187,12 @@ Para descargar el código de una rama del servidor lanzaremos un
 
 > git checkout -t origin/NOMBRE_DE_TU_RAMA
 
+## Deshacer commit
+
+Si nos hemos equivocado haciendo un commit (detectamos que hemos olvidado añadir y/o eliminar algún fichero, se ha introducido algún fallo, ...) y nos damos cuenta antes de hacer el push, podemos eliminar dicho commit sin perder los cambios que se hayan hecho en los ficheros lanzando un
+
+> git reset HEAD~1
+
 ## Bibliografía
 
 + [Chuleta GIT](https://training.github.com/kit/downloads/es_ES/github-git-cheat-sheet.pdf)
